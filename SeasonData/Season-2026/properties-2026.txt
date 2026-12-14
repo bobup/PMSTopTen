@@ -178,6 +178,69 @@ PMSOpenWaterResultFile \
 #		Meet is sanctioned by PMS - (yes=1, no=0)
 
 
+USMSEpostals \
+						epostal-1hr-MENS-{YearBeingProcessed}.csv; \
+							USMS@@@ \
+							0@@@ \
+							1 hour@@@ \
+							Yards@@@ \
+							{YearBeingProcessed} USMS Mens 1-Hour Virtual Championship@@@ \
+							https://www.usms.org/events/national-championships/virtual-championships/2026-virtual-championships/2026-1-hour-virtual-championship@@@ \
+							{YearBeingProcessed}-01-01@@@ \
+							{YearBeingProcessed}-02-04@@@ \
+							0; \
+						epostal-1hr-WOMENS-{YearBeingProcessed}.csv; \
+							USMS@@@ \
+							0@@@ \
+							1 hour@@@ \
+							Yards@@@ \
+							{YearBeingProcessed} USMS Womens 1-Hour Virtual Championship@@@ \
+							https://www.usms.org/events/national-championships/virtual-championships/2026-virtual-championships/2026-1-hour-virtual-championship@@@ \
+							{YearBeingProcessed}-01-01@@@ \
+							{YearBeingProcessed}-02-04@@@ \
+							0; \
+						epostal-5k-MENS-{YearBeingProcessed}.csv;  \
+							USMS@@@ \
+							5000@@@ \
+							0@@@ \
+							Meters@@@ \
+							{YearBeingProcessed} USMS Mens 5K Virtual Championship@@@ \
+							https://www.usms.org/events/national-championships/virtual-championships/2026-virtual-championships/2026-5k-10k-virtual-championships@@@ \
+							{YearBeingProcessed}-05-15@@@ \
+							{YearBeingProcessed}-09-15@@@ \
+							0; \
+						epostal-5k-WOMENS-{YearBeingProcessed}.csv;  \
+							USMS@@@ \
+							5000@@@ \
+							0@@@ \
+							Meters@@@ \
+							{YearBeingProcessed} USMS Womens 5K Virtual Championship@@@ \
+							https://www.usms.org/events/national-championships/virtual-championships/2026-virtual-championships/2026-5k-10k-virtual-championships@@@ \
+							{YearBeingProcessed}-05-15@@@ \
+							{YearBeingProcessed}-09-15@@@ \
+							0; \
+						epostal-10k-MENS-{YearBeingProcessed}.csv; \
+							USMS@@@ \
+							10000@@@ \
+							0@@@ \
+							Meters@@@ \
+							{YearBeingProcessed} USMS Mens 10K Virtual Championship@@@ \
+							https://www.usms.org/events/national-championships/virtual-championships/2026-virtual-championships/2026-5k-10k-virtual-championships@@@ \
+							{YearBeingProcessed}-05-15@@@ \
+							{YearBeingProcessed}-09-15@@@ \
+							0; \
+						epostal-10k-WOMENS-{YearBeingProcessed}.csv; \
+							USMS@@@ \
+							10000@@@ \
+							0@@@ \
+							Meters@@@ \
+							{YearBeingProcessed} USMS Womens 10K Virtual Championship@@@ \
+							https://www.usms.org/events/national-championships/virtual-championships/2026-virtual-championships/2026-5k-10k-virtual-championships@@@ \
+							{YearBeingProcessed}-05-15@@@ \
+							{YearBeingProcessed}-09-15@@@ \
+							0;
+
+
 >skip
 
 USMSEpostals \

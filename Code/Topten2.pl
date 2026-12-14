@@ -165,14 +165,15 @@ my $processEPostal			= $RESULT_FILES_TO_READ & 0b1000000;
 # For example to turn off PMS Top Ten processing enable the block below and do this (don't 
 # include comment symbol):
 #	$processPMSTopTen = 0;
+#!!!!!!
 if( 0 ) {
-$processPMSTopTen = 1;
+$processPMSTopTen = 0;
 $processUSMSTopTen = 0;
 $processPMSRecords = 0;
 $processUSMSRecords = 0;
 $processPMSOW	 = 0;
 $processFakeData	 = 0;
-$processEPostal	 = 0;
+$processEPostal	 = 1;
 }
 
 # Once we override what we want above re-set our bitmap:
@@ -5253,8 +5254,12 @@ sub PrintResultsExcelSOTY($$$$) {
 				
 			# this swimmer is a top overall swimmer
 			# roughly how many opponents did this swimmer have?
-			my $numOpponents = GetNumberOfCompetitorsForGenderAgeGroup( $yearBeingProcessed, 
+			my $numOpponents = -1;
+#!!!!!
+if(0) {		# WE CAN'T ACCESS USMS, SO DON'T EVEN TRY...
+			$numOpponents = GetNumberOfCompetitorsForGenderAgeGroup( $yearBeingProcessed, 
 				$gender, $ageGroup, "SCY" );
+}
 			
 			# add this swimmer to the top SOTY excel file
 			my $middleInitialStr = "";
@@ -5436,7 +5441,9 @@ sub GetSwimmerMeetDetails( $ ) {
 	my ($sth, $rv);
 	my $query;
 	my %listOfPointMeets;
-		
+
+#!!!!!
+if(0) {  # usms won't let me hit their pages! (skip this block to avoid USMS, but then no hidden meets)
 	if( ! defined( $GotUSMSDirectoryInfo{$swimmerId} ) )  {
 		# dig into this swimmer's USMS Directory looking for hidden meets:
 		TT_USMSDirectory::GetUSMSDirectoryInfo( $swimmerId );
@@ -5450,6 +5457,7 @@ sub GetSwimmerMeetDetails( $ ) {
 			}
 		}
 	}
+}
 		
 	# get the list of different meets this swimmer earned points in (each OW event is a "swim meet")
 	# and count the number of such meets and such meets sanctioned by PMS.
